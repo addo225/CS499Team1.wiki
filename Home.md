@@ -1,1 +1,1 @@
-Welcome to the CS499Team1 wiki!
+Welcome to the CS499Team1 wiki
