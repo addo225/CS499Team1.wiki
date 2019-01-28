@@ -1,5 +1,5 @@
-GCCR COUNT TOTAL: 637 Words
-* Resume: 540 Words 
+GCCR COUNT TOTAL: 597 Words
+* Resume: 500 Words 
 * 1/24/2019: 97 Words
 
 1/24/2019:
