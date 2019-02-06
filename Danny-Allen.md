@@ -32,6 +32,58 @@ Next Meeting: We are scheduled to meet with Dr. Sabrina Brown for the second tim
 
 Requirements Elicitation/Use Case Modeling Assignment: The four of us split up the work evenly and completed the requirements elicitation/use case modeling assignment.
 
+Meeting Notes 3
+
+Date: February 4, 2019
+
+Time: 5:45pm - 6:15pm EST
+
+Location: Student Center, Lexington, KY 40503
+
+Members: Najwa Abu-Taha, Michael Lawson, Danny Allen, Alex Dotson
+
+Purpose of Meeting: Weekly meetup to discuss what we need from Dr. Brown tomorrow, and we began splitting up the requirements planning assignment.
+
+Notes:
+
+We began our meeting by discussing what we need from Dr. Brown tomorrow. We still do not have access to her web form that gives the proper flow for the DSI form. We also have a concern about the login. Should any coroner be able to register an account, or should they request an account and have an admin approve it.
+
+In regards to the large amount of writing in the project plan assignment due next Friday, we began to split up the work. For now, I’m responsible for the introduction, product overview, and the development & target environment. We have tentatively decided to finish this part of the assignment by next Monday, the divide up the final amount of work.
+
+Later this week, I will begin experimenting with a few platforms to find out which best suits our need for a cross platform development.
+
+Meeting Notes 4
+
+Date: February 5, 2019
+
+Time: 5:00pm - 6:00pm EST
+
+Location: Public Health Building, Lexington, KY 40503
+
+Members: Najwa Abu-Taha, Michael Lawson, Danny Allen, Alex Dotson, Dr. Sabrina Brown
+
+Purpose of Meeting: Weekly meeting with Dr. Brown to discuss the development of the death scene investigation mobile app.
+
+Notes:
+
+Dr. Brown instructed us on how to reach the online DSI form; we will need to register as Fayette County coroners. If we want to use the administrative side, Dr. Brown must bring us to the data center. From there, we can get access to coroners and deputies. She will provide us with the official DSI logo.
+
+As far as the log on page goes, coroners or deputies will sign up on their computer, then use their unique login to access our app. We discussed the possibility of just building on one platform. Jefferson County is providing mobile phones to their coroners, and we may just need to build for that platform. Dr. Brown will reach out to her and let us know by February 6, 2019. It’s an important feature that coroners will be able to give access to other members in the system to view the forms they have created. This will help with different levels of permissions.
+
+Finally, we decided that we will not need to meet next week as we have plenty of paperwork to do, but we are tentatively scheduled for Tuesday, February 19, 2019.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
