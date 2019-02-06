@@ -12,6 +12,8 @@ Meeting 3: 196
 
 Meeting 4: 242
 
+
+
 Meeting Notes 1
 
 Date: January 24, 2019
