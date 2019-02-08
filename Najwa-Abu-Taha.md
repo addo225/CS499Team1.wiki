@@ -1,10 +1,11 @@
-GCCR COUNT TOTAL: 1240 Words
+GCCR COUNT TOTAL: 1400 Words
 * Resume: 500 Words 
 * Use Cases: 313 Words
 * 1/24/2019: 101 Words
 * 1/28/2019: 106 Words
 * 1/31/2019: 124 Words
 * 2/4/2019: 96 Words
+* 2/5/2019: 160 Words.
 
 1/24/2019:
 Today we met up with Dr. Sabrina Brown. We discussed the specifics of what she would like to expect from us at the end of the semester. We talked about the requirements that is needed for the App. We set a time to meet next week with Dr.Sabrina Brown and one of her Colleague's Arnie Strongberg because we are going to have to talk to him about migrating the information to the uky servers. 
@@ -16,6 +17,8 @@ Today we had our first official meeting as a group, we discussed the programming
 1/31/2019:
 Today we had another meeting with Dr. Brown and one of her colleagues that she works with in the Public Health department. We talked more on how she would like the application to look like and what logo and colors she would like on the application. Dr. Brown also talked with Arnie who is in charge of the servers here at uky and gave us two option thats could be used for the database, either redcap or SQL. As a group we chose SQL since it would have  been easier and more user friendly for all of us. We decided on a second meet up time for Tuesday, 5th of February, just to show her our plan and what else needs to be done. 
 
-1/4/2019:
+2/4/2019:
 Today me and my group met and we talked about what we wanted to talk about in our meeting with Dr. Brown on Tuesday, we wanted to ask Dr. Brown about some of the requirements and to make sure that we are executing it the way she would like us to. We also discussed and split up the work for the Project Plan Assignment that is due on the 15th of February. We tried to split up the work equally between us 4 so we would all be able to have the same amount of work.
 
+2/5/2019:
+Today we had another meeting with Dr. Brown just so we could be able to finalize the final requirements for our application. We also talked to Dr. Brown about the logo that she would like us to use, she gave us a rough idea but said that she'll provide with a logo. Dr.Brown also suggested that we use Fayette County's for a guide to use the DSI online form. We also talked about the different permissions each coroner would be able to have, so we said that different coroners will be able to give access to other coroners in the system if they need to view their forms. We also decided that the coroners and deputies will first have to sign up in the computer in order to be in the database, and then they can easily sign in the app with that same username and password. We set up the next meeting with Dr. Brown for February 19, 2019.
