@@ -1,6 +1,8 @@
 GCCR total count:  
+***
 - Resume: 500  
 - Use Cases: 313  
+- Project Plan:  
 - Ethics Essay:  
 ***
 January 24, 2019 - Initial meeting with Dr.Sabrina Brown
