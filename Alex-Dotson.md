@@ -1,16 +1,17 @@
-GCCR total count: 1,160  
+#### GCCR total count: 1,450  
 ***
+Assignment Word Counts
 - Resume: 500  
-- Use Cases Assignment: 313  
-- Project Plan Assignment:  
-- Ethics Essay Assignment:  
-- Architecture Assignment:  
-- Coding Assignment:  
+- Use Cases: 313  
+- Project Plan:  
+- Ethics Essay:  
+- Architecture:  
+- Coding:  
 ***
 January 24, 2019 - Initial meeting with Dr.Sabrina Brown
 
-In this initial meeting we discussed some of the basic work flow for coroners. The creation of the current Death Scene Investigation (DSI) form was created by Dr.Brown and her team as a solution to the problem of consistent data collection from case to case. She mentioned that before the DSI form many of the coroners were keeping track of notes via sticky notes. The first bit of information of the DSI for is used for the Death Certificate and the rest is "Gossip" that may be used for further investigative needs. There exists a web interface for entering the DSI information that show the basic logic flow that the app will need to imitate. We will be given administrative access to the site to study its logic. Some additional feature she would like to have added include geo-tagging to location of the investigation to auto fill location data as well as allow several photos to be taken and attached to the form. The app will need to be capable of functioning offline due some many locations, in Jefferson county for example, will not have access to the internet or mobile data. The App will also be cross platform for iOS and Android. Dr.Brown will discuss the database requirements with Dr.Stromberg who will be managing the database and share that information next meeting if we are unable to attend her meeting with him.  
-(WC: 242)
+In this initial meeting we discussed some of the basic work flow for coroners. The creation of the current Death Scene Investigation (DSI) form was created by Dr.Brown and her team as a solution to the problem of consistent data collection from case to case. She mentioned that before the DSI form many of the coroners were keeping track of notes via sticky notes. The first bit of information of the DSI for is used for the Death Certificate and the rest is "Gossip" that may be used for further investigative needs. There exists a web interface for entering the DSI information that show the basic logic flow that the app will need to imitate. We will be given administrative access to the site to study its logic. Some additional feature she would like to have added include geo-tagging to location of the investigation to auto fill location data as well as allow several photos to be taken and attached to the form. The app will need to be capable of functioning offline due some many locations, in Jefferson county for example, will not have access to the internet or mobile data. The App will also be cross platform for iOS and Android. Dr.Brown will discuss the database requirements with Dr.Stromberg who will be managing the database and share that information next meeting if we are unable to attend her meeting with him. Our next meeting was scheduled for Wednesday January 30, 2019.  
+(WC: 252)
 ***
 Began looking into cross platform app development SDKs and environments.  
 main candidates look to be:
@@ -25,3 +26,19 @@ January 28, 2019 - First official team meeting
 In this meeting we discussed what programming language to use as well what environments we would like to use. We determined that html and js seem to be the most universally used cross platform coding languages. Nejwa spoke of a conversation with a friend who suggested using reactjs however both Ionic and Sencha are built on top of reactjs. After this discussion we Collectively completed the Use Cases Assignment.  
 (WC: 77)
 ***
+Our planned meeting with Dr.Brown on Wednesday January 30, 2019 was delayed due the University of Kentucky closing because of weather conditions (Severe risk of Frostbite). The meeting was rescheduled for the following day at 5:00 pm.  
+(WC: 37)
+***
+January 31, 2019 - Second Meeting with Dr.Brown
+
+In this meeting Dr. Brown brought one of her colleagues and we discussed more on how the app should function as well as some of the theme requirements such as coloring and logos to be used. Dr.Brown also relayed information about the database from her conversation with Dr.Stromberg on what type of database to use. The primary options that Dr.Stromberg determined where either Redcap or SQL. Redcap has a more flexible database and is used elsewhere on campus however its setup is significantly more complex. This being the case we decided to go with SQL as we are all at least somewhat familiar with it. Our next meeting was scheduled for Tuesday February 5, 2019.  
+(WC: 123)
+***
+February 4, 2019 - Team Meeting
+
+We began out meeting by discussing what we would like to ask Dr.Brown our next meeting. We decided that none of us understood what we needed to do to gain access to the existing website as her instructions felt incomplete. We also decided that we needed to go over the requirements of the project with her as some of the features had grown and/or changed by necessity. While talking we also stumbled upon an issue on login that would need Dr.Browns input. After our questions were settled, we started to work on the project plan assignment by dividing the section so as to have an equal amount of effort required from each of us.  
+(WC: 120)
+***
+February 5, 2019 - meeting with Dr.Brown
+
+To begin this meeting Dr.Brown showed us in more detail how to get access to the Web form. We will have to register as Fayette County coroners, as Fayette county does not currently use this system this will tell them than any of the data from Fayette county is only test data. To see much more of the Administration of the current database we would need to go to the sever's location. While this will give much more transparency on how the system works there is a risk of exposing us to sensitive data. When asked how she would like to login managed we decided that any account creation or password management is to happen on existing or future PC interface and not on the app, it will only act as a portal to the system. We then discussed the possibility of focusing on only one mobile OS as it appears that the differences between platforms is such that we would essentially need to write two apps concurrently.
