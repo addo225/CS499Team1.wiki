@@ -1,4 +1,4 @@
-#### GCCR total count: 1,450  
+### GCCR total count: 1,728  
 ***
 Assignment Word Counts
 - Resume: 500  
@@ -41,4 +41,6 @@ We began out meeting by discussing what we would like to ask Dr.Brown our next m
 ***
 February 5, 2019 - meeting with Dr.Brown
 
-To begin this meeting Dr.Brown showed us in more detail how to get access to the Web form. We will have to register as Fayette County coroners, as Fayette county does not currently use this system this will tell them than any of the data from Fayette county is only test data. To see much more of the Administration of the current database we would need to go to the sever's location. While this will give much more transparency on how the system works there is a risk of exposing us to sensitive data. When asked how she would like to login managed we decided that any account creation or password management is to happen on existing or future PC interface and not on the app, it will only act as a portal to the system. We then discussed the possibility of focusing on only one mobile OS as it appears that the differences between platforms is such that we would essentially need to write two apps concurrently.
+To begin this meeting Dr.Brown showed us in more detail how to get access to the Web form. We will have to register as Fayette County coroners, as Fayette county does not currently use this system this will tell them than any of the data from Fayette county is only test data. To see much more of the Administration of the current database we would need to go to the sever's location. While this will give much more transparency on how the system works there is a risk of exposing us to sensitive data. When asked how she would like to login managed we decided that any account creation or password management is to happen on existing or future PC interface and not on the app, it will only act as a portal to the system. We then discussed the possibility of focusing on only one mobile OS as it appears that the differences between platforms is such that we would essentially need to write two apps concurrently. Dr.Brown agrees that focusing on one platform will result in a better app and will reach out to the pilot county who is providing phones their coroners to see what platform they will be using. Further confirmation of the app's requirements where held, and we decided that for permission levels we can drastically reduce the complexity by allowing coroners to manually give access to reports to others via an app interface. We decided that at the current stage, given her openness to messaging, we will change to a biweekly meeting for now and our next meeting is set for Tuesday February 19, 2019.  
+(WC: 278)
+***
