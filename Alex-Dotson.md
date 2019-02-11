@@ -1,9 +1,11 @@
 GCCR total count:  
 ***
 - Resume: 500  
-- Use Cases: 313  
-- Project Plan:  
-- Ethics Essay:  
+- Use Cases Assignment: 313  
+- Project Plan Assignment:  
+- Ethics Essay Assignment:  
+- Architecture Assignment:  
+- Coding Assignment:  
 ***
 January 24, 2019 - Initial meeting with Dr.Sabrina Brown
 
