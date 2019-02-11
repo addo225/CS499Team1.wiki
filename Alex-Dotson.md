@@ -1,4 +1,4 @@
-GCCR total count:  
+GCCR total count: 1,160  
 ***
 - Resume: 500  
 - Use Cases Assignment: 313  
