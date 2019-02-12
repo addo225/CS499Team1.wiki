@@ -1,4 +1,4 @@
-GCCR Count Total: 1831
+GCCR Count Total: 1992
 
 Resume: 500
 
@@ -12,6 +12,7 @@ Meeting 3: 196
 
 Meeting 4: 242
 
+Meeting 5: 161
 
 
 Meeting Notes 1
@@ -87,6 +88,31 @@ Dr. Brown instructed us on how to reach the online DSI form; we will need to reg
 As far as the log on page goes, coroners or deputies will sign up on their computer, then use their unique login to access our app. We discussed the possibility of just building on one platform. Jefferson County is providing mobile phones to their coroners, and we may just need to build for that platform. Dr. Brown will reach out to her and let us know by February 6, 2019. It’s an important feature that coroners will be able to give access to other members in the system to view the forms they have created. This will help with different levels of permissions.
 
 Finally, we decided that we will not need to meet next week as we have plenty of paperwork to do, but we are tentatively scheduled for Tuesday, February 19, 2019.
+
+Meeting Notes 5
+
+Date: February 11, 2019
+
+Time: 5:30pm - 6:15pm EST
+
+Location: Student Center, Lexington, KY 40503
+
+Members: Najwa Abu-Taha, Michael Lawson, Danny Allen, Alex Dotson
+
+Purpose of Meeting: Weekly meetup to discuss our progress on the project plan assignment and the beginning of programming for the app.
+
+Notes:
+
+We began by discussing what we were all to have completed for this meeting. We had divided up the project plan assignment and everyone finished their parts. I was responsible for the introduction, project scope, project overview, and development environment. After reviewing and revising everyone’s parts we moved onto the next section of the project.
+
+We constructed a list of all the major features in our application, then discussed the number of story points we wanted to put for each one. It didn’t take long as we were all in agreeance on most features. To close out the meeting, we discussed what we will all have completed for next week.
+
+
+
+
+
+
+
 
 
 
