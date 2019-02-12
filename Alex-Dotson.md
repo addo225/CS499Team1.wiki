@@ -11,7 +11,7 @@ Assignment Word Counts
 - Architecture:  
 - Coding:  
 ***
-- Developer Blog Total Word Count: 997
+- Developer Blog Total WC: 997
 ***
 January 24, 2019 - Initial meeting with Dr.Sabrina Brown
 
