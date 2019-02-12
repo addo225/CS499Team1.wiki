@@ -1,12 +1,17 @@
-### GCCR total count: 1,728  
+### GCCR Total Count: 2,624  
 ***
 Assignment Word Counts
 - Resume: 500  
 - Use Cases: 313  
-- Project Plan:  
+- Project Plan Total:  
+    - Requirements Document: 743  
+    - Planning and Estimating: 71  
+    - Metrics:  
 - Ethics Essay:  
 - Architecture:  
 - Coding:  
+***
+- Developer Blog Total Word Count: 997
 ***
 January 24, 2019 - Initial meeting with Dr.Sabrina Brown
 
@@ -43,4 +48,9 @@ February 5, 2019 - meeting with Dr.Brown
 
 To begin this meeting Dr.Brown showed us in more detail how to get access to the Web form. We will have to register as Fayette County coroners, as Fayette county does not currently use this system this will tell them than any of the data from Fayette county is only test data. To see much more of the Administration of the current database we would need to go to the sever's location. While this will give much more transparency on how the system works there is a risk of exposing us to sensitive data. When asked how she would like to login managed we decided that any account creation or password management is to happen on existing or future PC interface and not on the app, it will only act as a portal to the system. We then discussed the possibility of focusing on only one mobile OS as it appears that the differences between platforms is such that we would essentially need to write two apps concurrently. Dr.Brown agrees that focusing on one platform will result in a better app and will reach out to the pilot county who is providing phones their coroners to see what platform they will be using. Further confirmation of the app's requirements where held, and we decided that for permission levels we can drastically reduce the complexity by allowing coroners to manually give access to reports to others via an app interface. We decided that at the current stage, given her openness to messaging, we will change to a biweekly meeting for now and our next meeting is set for Tuesday February 19, 2019.  
 (WC: 278)
+***
+February 11, 2019 - Team Meeting
+
+This meeting consisted primarily on working on the project plan assignment and discussing some of the points that some of us were uncertain of. We predicted that the requirements document would soon be completed once everyone was finished polishing their section and collectively completed the planning and estimates document. Given the due date change of the assignment, we decided to do further research for the metrics document and we will collectively complete it next team meeting.  
+(WC: 82)
 ***
