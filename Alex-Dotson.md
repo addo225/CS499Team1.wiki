@@ -1,12 +1,12 @@
-### GCCR Total Count: 2,624  
+### GCCR Total Count: 2,696  
 ***
 Assignment Word Counts
 - Resume: 500  
 - Use Cases: 313  
-- Project Plan Total:  
+- Project Plan Total:  886
     - Requirements Document: 743  
-    - Planning and Estimating: 71  
-    - Metrics:  
+    - Planning and Estimating: 81  
+    - Metrics: 62  
 - Ethics Essay:  
 - Architecture:  
 - Coding:  
