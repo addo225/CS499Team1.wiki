@@ -1,12 +1,12 @@
-GCCR COUNT TOTAL: 1435 Words
-* Resume:    500 Words 
-* Use Cases: 313 Words
-* Proj Plan: 
-* 1/24/2019: 101 Words
-* 1/28/2019: 106 Words
-* 1/31/2019: 124 Words
-* 2/4/2019:  131 Words
-* 2/5/2019:  160 Words
+GCCR COUNT TOTAL: 2460 Words
+* Resume:    500  Words 
+* Use Cases: 313  Words
+* Proj Plan: 1025 Words
+* 1/24/2019: 101  Words
+* 1/28/2019: 106  Words
+* 1/31/2019: 124  Words
+* 2/4/2019:  131  Words
+* 2/5/2019:  160  Words
 
 1/24/2019:
 Today we met up with Dr. Sabrina Brown. We discussed the specifics of what she would like to expect from us at the end of the semester. We talked about the requirements that is needed for the App. We set a time to meet next week with Dr.Sabrina Brown and one of her Colleague's Arnie Strongberg because we are going to have to talk to him about migrating the information to the uky servers. 
