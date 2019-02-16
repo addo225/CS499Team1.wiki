@@ -1,8 +1,8 @@
-GCCR COUNT TOTAL: 2460 Words
+GCCR COUNT TOTAL: 3009 Words
 * Resume:    500  Words 
 * Use Cases: 313  Words
 * Proj Plan: 1025 Words
-* Eth Essay: 
+* Eth Essay: 549  Words
 * 1/24/2019: 101  Words
 * 1/28/2019: 106  Words
 * 1/31/2019: 124  Words
