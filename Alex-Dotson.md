@@ -1,4 +1,4 @@
-### GCCR Total Count: 2,703  
+### GCCR Total Count: 3,345  
 ***
 Assignment Word Counts
 - Resume: 500  
@@ -7,7 +7,7 @@ Assignment Word Counts
     - Requirements Document: 743  
     - Planning and Estimating: 88  
     - Metrics: 62  
-- Ethics Essay:  
+- Ethics Essay: 642  
 - Architecture:  
 - Coding:  
 ***
