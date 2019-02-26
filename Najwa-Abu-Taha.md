@@ -3,6 +3,8 @@ GCCR COUNT TOTAL: 3148 Words
 * Use Cases: 313  Words
 * Proj Plan: 1032 Words
 * Eth Essay: 549  Words
+* Arch Assn:
+* Code Assn:
 * 1/24/2019: 101  Words
 * 1/28/2019: 106  Words
 * 1/31/2019: 124  Words
@@ -31,3 +33,4 @@ Today we had another meeting with Dr. Brown just so we could be able to finalize
 Today we had another group meeting. In this meeting we discussed what things we had completed for the project plan assignment, in the Project plan assignment, I was in charge of the user interactions, system model and the conclusion. We also completed the rest of the work like the metrics and the planning and estimating together as a group because we found it was easier rather than splitting the work between the four of us. We also wrote a tentative schedule of what we would like to accomplish and when we would like it to be accomplished. So far there has been no issues during our group meeting, we as a group are agreeing on how we would like things to go and how we would like our application to look like. 
 
 2/26/2019:
+Today we met up with Dr. Sabrina Brown, and we showed her our project plan assignment just to get her feedback and see if we missed anything, or if we got anything wrong. We also asked Dr. Brown ...
