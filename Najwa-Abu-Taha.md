@@ -1,4 +1,4 @@
-GCCR COUNT TOTAL: 3016 Words
+GCCR COUNT TOTAL: 3148 Words
 * Resume:    500  Words 
 * Use Cases: 313  Words
 * Proj Plan: 1032 Words
@@ -8,6 +8,8 @@ GCCR COUNT TOTAL: 3016 Words
 * 1/31/2019: 124  Words
 * 2/4/2019:  131  Words
 * 2/5/2019:  160  Words
+* 2/11/2019: 132  Words
+* 2/26/2019: 
 
 1/24/2019:
 Today we met up with Dr. Sabrina Brown. We discussed the specifics of what she would like to expect from us at the end of the semester. We talked about the requirements that is needed for the App. We set a time to meet next week with Dr.Sabrina Brown and one of her Colleague's Arnie Strongberg because we are going to have to talk to him about migrating the information to the uky servers. 
@@ -24,3 +26,8 @@ Today me and my group met and we talked about what we wanted to talk about in ou
 
 2/5/2019:
 Today we had another meeting with Dr. Brown just so we could be able to finalize the final requirements for our application. We also talked to Dr. Brown about the logo that she would like us to use, she gave us a rough idea but said that she'll provide with a logo. Dr.Brown also suggested that we use Fayette County's for a guide to use the DSI online form. We also talked about the different permissions each coroner would be able to have, so we said that different coroners will be able to give access to other coroners in the system if they need to view their forms. We also decided that the coroners and deputies will first have to sign up in the computer in order to be in the database, and then they can easily sign in the app with that same username and password. We set up the next meeting with Dr. Brown for February 19, 2019.
+
+2/11/2019:
+Today we had another group meeting. In this meeting we discussed what things we had completed for the project plan assignment, in the Project plan assignment, I was in charge of the user interactions, system model and the conclusion. We also completed the rest of the work like the metrics and the planning and estimating together as a group because we found it was easier rather than splitting the work between the four of us. We also wrote a tentative schedule of what we would like to accomplish and when we would like it to be accomplished. So far there has been no issues during our group meeting, we as a group are agreeing on how we would like things to go and how we would like our application to look like. 
+
+2/26/2019:
