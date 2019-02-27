@@ -1,4 +1,4 @@
-GCCR COUNT TOTAL: 3148 Words
+GCCR COUNT TOTAL: 3370 Words
 * Resume:    500  Words 
 * Use Cases: 313  Words
 * Proj Plan: 1032 Words
@@ -11,7 +11,7 @@ GCCR COUNT TOTAL: 3148 Words
 * 2/4/2019:  131  Words
 * 2/5/2019:  160  Words
 * 2/11/2019: 132  Words
-* 2/26/2019: 
+* 2/26/2019: 222  Words
 
 1/24/2019:
 Today we met up with Dr. Sabrina Brown. We discussed the specifics of what she would like to expect from us at the end of the semester. We talked about the requirements that is needed for the App. We set a time to meet next week with Dr.Sabrina Brown and one of her Colleague's Arnie Strongberg because we are going to have to talk to him about migrating the information to the uky servers. 
@@ -33,4 +33,4 @@ Today we had another meeting with Dr. Brown just so we could be able to finalize
 Today we had another group meeting. In this meeting we discussed what things we had completed for the project plan assignment, in the Project plan assignment, I was in charge of the user interactions, system model and the conclusion. We also completed the rest of the work like the metrics and the planning and estimating together as a group because we found it was easier rather than splitting the work between the four of us. We also wrote a tentative schedule of what we would like to accomplish and when we would like it to be accomplished. So far there has been no issues during our group meeting, we as a group are agreeing on how we would like things to go and how we would like our application to look like. 
 
 2/26/2019:
-Today we met up with Dr. Sabrina Brown, and we showed her our project plan assignment just to get her feedback and see if we missed anything, or if we got anything wrong. We also asked Dr. Brown ...
+Today we met up with Dr. Sabrina Brown, and we showed her our project plan assignment just to get her feedback and see if we missed anything, or if we got anything wrong. Dr. Brown was very happy and satisfied with our project plan and told us that we were on the right track on building her application that way it is intended to work. We also signed up with the Fayette county coroner system with the help of Dr. Brown to get an overview on how the application's folder should look like, all we are waiting for is the authorization to be able to get into the system. We also talked about setting a meeting with Dr. Brown's colleague Arnie to talk about the databases that the application will be using. After our meeting with Dr. Brown, we had our group meeting because we could not meet as a group on Monday. Alex showed us how to upload our code to the git repository, and Michael explained to us how he coded out login page for the application. We also split up the architecture assignment between the four of us and planned to get it done before Sunday. We also planned to meet on Sunday to write up our presentation go over it before we have to present to the class. 
