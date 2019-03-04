@@ -1,4 +1,4 @@
-GCCR COUNT TOTAL: 3935 Words
+GCCR COUNT TOTAL: 4068 Words
 * Resume:    500  Words 
 * Use Cases: 313  Words
 * Proj Plan: 1032 Words
@@ -12,7 +12,7 @@ GCCR COUNT TOTAL: 3935 Words
 * 2/5/2019:  160  Words
 * 2/11/2019: 132  Words
 * 2/26/2019: 222  Words
-* 3/3/2019:  
+* 3/3/2019:  133  Words
 
 1/24/2019:
 Today we met up with Dr. Sabrina Brown. We discussed the specifics of what she would like to expect from us at the end of the semester. We talked about the requirements that is needed for the App. We set a time to meet next week with Dr.Sabrina Brown and one of her Colleague's Arnie Strongberg because we are going to have to talk to him about migrating the information to the uky servers. 
@@ -37,3 +37,4 @@ Today we had another group meeting. In this meeting we discussed what things we 
 Today we met up with Dr. Sabrina Brown, and we showed her our project plan assignment just to get her feedback and see if we missed anything, or if we got anything wrong. Dr. Brown was very happy and satisfied with our project plan and told us that we were on the right track on building her application that way it is intended to work. We also signed up with the Fayette county coroner system with the help of Dr. Brown to get an overview on how the application's folder should look like, all we are waiting for is the authorization to be able to get into the system. We also talked about setting a meeting with Dr. Brown's colleague Arnie to talk about the databases that the application will be using. After our meeting with Dr. Brown, we had our group meeting because we could not meet as a group on Monday. Alex showed us how to upload our code to the git repository, and Michael explained to us how he coded out login page for the application. We also split up the architecture assignment between the four of us and planned to get it done before Sunday. We also planned to meet on Sunday to write up our presentation go over it before we have to present to the class. 
 
 3/3/2019:
+Today we put up as a group to discuss and finalize out architecture assignment, we split the assignment equally between the four of us. I was in charge of the testing part of the assignment, I came up with 10 test case that we are going to need to let us test the application and make sure that our application is working according to the design specification of Dr. Brown. We as a group did the metrics specification and updated it from last week's assignment. We also discussed the presentation for the architecture assignment and split up the parts for each group member to talk about in class. We also set up a meeting on Monday with the presentation U to go over the presentation to make sure that is good to present.
