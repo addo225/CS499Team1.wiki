@@ -1,9 +1,9 @@
-GCCR COUNT TOTAL: 3886 Words
+GCCR COUNT TOTAL: 3935 Words
 * Resume:    500  Words 
 * Use Cases: 313  Words
 * Proj Plan: 1032 Words
 * Eth Essay: 549  Words
-* Arch Assn: 516  Words
+* Arch Assn: 565  Words
 * Code Assn:
 * 1/24/2019: 101  Words
 * 1/28/2019: 106  Words
