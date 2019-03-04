@@ -1,4 +1,4 @@
-### GCCR Total Count: 3,345  
+### GCCR Total Count: 3,678
 ***
 Assignment Word Counts
 - Resume: 500  
@@ -8,7 +8,7 @@ Assignment Word Counts
     - Planning and Estimating: 88  
     - Metrics: 62  
 - Ethics Essay: 642  
-- Architecture:  
+- Architecture: 333  
 - Coding:  
 ***
 - Developer Blog Total WC: 997
