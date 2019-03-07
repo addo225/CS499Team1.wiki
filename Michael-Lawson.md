@@ -4,6 +4,11 @@
 01/28/2019: Initial team meeting. We discussed the programming language and development platform that we will be using to complete the mobile application. We then completed the Use Case Assignment as a team. (WC: 32)
 
 ***
+01/31/2019: Second meeting with Dr. Brown. We met with Dr. Brown and one of her colleagues from the Public Health department. We inquired as to what she would want out of the aesthetic design of the user interface, as well as about gaining access to the CIRS web application. Dr. Brown relayed information from her meeting with Dr. Stromberg about setting up the new KVDRS website on servers housed at the University of Kentucky. Dr. Stromberg had decided to use either Redcap or SQL to manage the database, Alex informed the team that while Redcap is more flexible and is in widespread use on campus, SQL would be the easier platform to work with. (WC: 114)
+
+***
+
+
 
 
 
