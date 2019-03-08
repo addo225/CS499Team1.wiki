@@ -13,6 +13,10 @@
 02/05/2019: Third meeting with Dr. Brown. We discussed access control requirements with Dr. Brown, and she helped clarify how we are meant to gain access to CIRS. We decided that we will be using a level 2 Role Based Access Control (RBAC) model for permissions, each coroner or deputy coroner will have access to the cases that they are working on, and have the option of granting others registered with CIRS access to these cases. Fayette county does not currently use the CIRS system, so, in order to gain access to CIRS, we will need to register for roles based out of Fayette county.  We were also informed that our mobile application does not have to handle user registration, only user log-in. (WC: 122)
 
 ***
+02/11/2019: Third group meeting. We primarily discussed the project plan assignment and worked collectively on the metrics and planning and estimating sections. We hammered out a rough schedule for when we would like to have features of the application finished. (WC: 40)
+
+***
+
 
 
 
