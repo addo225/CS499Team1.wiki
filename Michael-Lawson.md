@@ -10,6 +10,11 @@
 02/04/2019: Second meeting with group. We primarily discussed what we would talk about with Dr. Brown during our next meeting, we needed to clear up some confusion about the requirements and ask whether we could focus on compatibility with iOS, and attempt to port the app to Android at a later date. We then split up the Project Plan Assignment among us. We have determined that it is unnecessary to hold weekly meetings with Dr. Brown as we can contact her through text messaging, moving forward, our in person meetings with Dr. Brown will be held biweekly. (WC: 97)
 
 ***
+02/05/2019: Third meeting with Dr. Brown. We discussed access control requirements with Dr. Brown, and she helped clarify how we are meant to gain access to CIRS. We decided that we will be using a level 2 Role Based Access Control (RBAC) model for permissions, each coroner or deputy coroner will have access to the cases that they are working on, and have the option of granting others registered with CIRS access to these cases. Fayette county does not currently use the CIRS system, so, in order to gain access to CIRS, we will need to register for roles based out of Fayette county.  We were also informed that our mobile application does not have to handle user registration, only user log-in. (WC: 122)
+
+***
+
+
 
 
 
