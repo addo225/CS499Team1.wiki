@@ -16,6 +16,10 @@
 02/11/2019: Third group meeting. We primarily discussed the project plan assignment and worked collectively on the metrics and planning and estimating sections. We hammered out a rough schedule for when we would like to have features of the application finished. (WC: 40)
 
 ***
+02/22/2019: Sign in page. I completed the bulk of the work dealing with user login, we will still need to meet with Dr. Stromberg to determine where the server handles user authentication, and what kind of data it sends in response to an authentication request. We may also want to add the capability of saving user credentials to the iCloud keychain. (WC: 61)
+
+***
+
 
 
 
