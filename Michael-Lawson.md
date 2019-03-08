@@ -20,6 +20,11 @@
 
 
 ***
+02/26/2019: Fourth meeting with Dr. Brown, fourth group meeting. We received feedback on our Project Plan Assignment from Dr. Brown, we also signed up for the CIRS web application under her guidance, as we had neglected to do so after the last meeting. We requested that Dr. Brown would organize a meeting between our group and Dr. Stromberg after spring break, so that we can acquire the information we need to finalize the login page. We met as a group after we finished our meeting with Dr. Brown, I stepped through the login page code with the team and Alex showed me how to push an entire Xcode project onto github. We then split up the Architecture Assignment. (WC: 118)
+
+***
+
+
 
 
 
