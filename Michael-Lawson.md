@@ -1,3 +1,6 @@
+Developer notes WC total: 856
+
+***
 01/24/2019: Initial meeting with Dr. Brown. We primarily went over the workflow of coroners and deputy coroners from the time they enter the crime scene. Dr. Brown informed us that the means of data collection available to coroners is decentralized and disorganized. To remedy this, she has established the Kentucky Violent Death Reporting System (KVDRS) website at kvdrs.ky.gov, using funds allocated by the Center for Disease Control and Prevention (CDC). Through this site, coroners and deputy coroners can submit Death Scene Investigation (DSI) forms to the Coroner Investigation Reporting System (CIRS). Our objective is to create a cross platform mobile application that can interface with CIRS, and allow coroners and deputy coroners to work on and submit DSI forms from their android or iOS device. Dr. Brown expressed a desire for the mobile app to include voice dictation, along with the ability to automatically populate location information by utilizing the device GPS. Our second objective is to begin the process of migrating the KVDRS site onto servers at the University, Dr. Arnie Stromberg and his team will be assisting us with this task. (WC: 183)
 
 ***
@@ -23,6 +26,11 @@
 02/26/2019: Fourth meeting with Dr. Brown, fourth group meeting. We received feedback on our Project Plan Assignment from Dr. Brown, we also signed up for the CIRS web application under her guidance, as we had neglected to do so after the last meeting. We requested that Dr. Brown would organize a meeting between our group and Dr. Stromberg after spring break, so that we can acquire the information we need to finalize the login page. We met as a group after we finished our meeting with Dr. Brown, I stepped through the login page code with the team and Alex showed me how to push an entire Xcode project onto github. We then split up the Architecture Assignment. (WC: 118)
 
 ***
+03/03/2019: Fifth group meeting. We finished up the Architecture assignment and began working on the class presentation. We set up a practice presentation with presentation U on the 4th. (WC: 29)
+
+***
+03/04/2019: Practice presentation. We met to practice our in class architecture presentation at Presentation U. The practice went smoothly and we are fully prepared for the presentation. (WC: 27)
+
 
 
 
