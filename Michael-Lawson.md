@@ -3,13 +3,18 @@
 ***
 	
 Resume: ~405 (Not sure on this, have updated since submitting)
-Use Cases: 313	
+
+Use Cases: 313
+	
 Project Plan Total: 743
 * Requirements Document: 593
 * Planning and Estimating: 88
 * Metrics: 62
+
 Ethics Essay: 572
+
 Architecture: 143
+
 Developer notes WC total: 856
 
 ***
