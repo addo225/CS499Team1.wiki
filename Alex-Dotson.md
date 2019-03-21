@@ -1,6 +1,6 @@
-### GCCR Total Count: 3,678
+### GCCR Total Count: 3,718
 ***
-Assignment Word Counts
+Assignment Word Counts  
 - Resume: 500  
 - Use Cases: 313  
 - Project Plan Total:  886
@@ -10,6 +10,7 @@ Assignment Word Counts
 - Ethics Essay: 642  
 - Architecture: 333  
 - Coding:  
+(Official Count 3/21 not including DevBlog: 2,721)  
 ***
 - Developer Blog Total WC: 997
 ***
