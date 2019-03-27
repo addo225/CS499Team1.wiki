@@ -13,6 +13,8 @@ GCCR COUNT TOTAL: 4068 Words
 * 2/11/2019: 132  Words
 * 2/26/2019: 222  Words
 * 3/3/2019:  133  Words
+* 3/25/2019: 
+* 3/26/2019:
 
 1/24/2019:
 Today we met up with Dr. Sabrina Brown. We discussed the specifics of what she would like to expect from us at the end of the semester. We talked about the requirements that is needed for the App. We set a time to meet next week with Dr.Sabrina Brown and one of her Colleague's Arnie Strongberg because we are going to have to talk to him about migrating the information to the uky servers. 
@@ -38,3 +40,8 @@ Today we met up with Dr. Sabrina Brown, and we showed her our project plan assig
 
 3/3/2019:
 Today we put up as a group to discuss and finalize out architecture assignment, we split the assignment equally between the four of us. I was in charge of the testing part of the assignment, I came up with 10 test case that we are going to need to let us test the application and make sure that our application is working according to the design specification of Dr. Brown. We as a group did the metrics specification and updated it from last week's assignment. We also discussed the presentation for the architecture assignment and split up the parts for each group member to talk about in class. We also set up a meeting on Monday with the presentation U to go over the presentation to make sure that is good to present.
+
+3/25/2019:
+
+
+3/26/2019:
