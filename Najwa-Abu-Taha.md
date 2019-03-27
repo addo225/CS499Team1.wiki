@@ -1,4 +1,4 @@
-GCCR COUNT TOTAL: 4174 Words
+GCCR COUNT TOTAL: 4300 Words
 * Resume:    500  Words 
 * Use Cases: 313  Words
 * Proj Plan: 1032 Words
@@ -14,7 +14,7 @@ GCCR COUNT TOTAL: 4174 Words
 * 2/26/2019: 222  Words
 * 3/3/2019:  133  Words
 * 3/25/2019: 106  Words
-* 3/26/2019:
+* 3/26/2019: 126  Words
 
 1/24/2019:
 Today we met up with Dr. Sabrina Brown. We discussed the specifics of what she would like to expect from us at the end of the semester. We talked about the requirements that is needed for the App. We set a time to meet next week with Dr.Sabrina Brown and one of her Colleague's Arnie Strongberg because we are going to have to talk to him about migrating the information to the uky servers. 
@@ -45,3 +45,5 @@ Today we put up as a group to discuss and finalize out architecture assignment, 
 Today during our group meeting, we focused on splitting up the coding parts so we can make it easier for each of us. Michael took over the login page and the landing page, Danny took over the voice-to-text dictation and the GPS location, and Alex and I are going to focus on the main application form for the app. Alex and I decided to meet up on Thursday to knock them all out so the we would all be able to focus on linking everything together. We also decided on what we need to discuss with Dr. Stromberg and get the part for the databases done.
 
 3/26/2019:
+Today we met up with up with Dr. Stromberg and one of his IT technicians and came up for a solution for the database part for the application. Dr. Stromberg and his IT technicians are just going to build a simple virtual machine that is going to connect to our application where all the information is going to be stored once anyone saves a form. 
+We also talked to Dr. Brown and updated her on where we were in building application, we also talked to her about an issue with the KVDRS website that was going to be out outline in coding the application forms, however, if the website is not going to be fixed by Thursday, then we can just follow the DSI pdf version.
