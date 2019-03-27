@@ -13,7 +13,7 @@ GCCR COUNT TOTAL: 4068 Words
 * 2/11/2019: 132  Words
 * 2/26/2019: 222  Words
 * 3/3/2019:  133  Words
-* 3/25/2019: 
+* 3/25/2019: 106  Words
 * 3/26/2019:
 
 1/24/2019:
@@ -42,6 +42,6 @@ Today we met up with Dr. Sabrina Brown, and we showed her our project plan assig
 Today we put up as a group to discuss and finalize out architecture assignment, we split the assignment equally between the four of us. I was in charge of the testing part of the assignment, I came up with 10 test case that we are going to need to let us test the application and make sure that our application is working according to the design specification of Dr. Brown. We as a group did the metrics specification and updated it from last week's assignment. We also discussed the presentation for the architecture assignment and split up the parts for each group member to talk about in class. We also set up a meeting on Monday with the presentation U to go over the presentation to make sure that is good to present.
 
 3/25/2019:
-
+Today during our group meeting, we focused on splitting up the coding parts so we can make it easier for each of us. Michael took over the login page and the landing page, Danny took over the voice-to-text dictation and the GPS location, and Alex and I are going to focus on the main application form for the app. Alex and I decided to meet up on Thursday to knock them all out so the we would all be able to focus on linking everything together. We also decided on what we need to discuss with Dr. Stromberg and get the part for the databases done.
 
 3/26/2019:
