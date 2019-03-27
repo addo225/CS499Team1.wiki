@@ -1,4 +1,4 @@
-GCCR COUNT TOTAL: 4068 Words
+GCCR COUNT TOTAL: 4174 Words
 * Resume:    500  Words 
 * Use Cases: 313  Words
 * Proj Plan: 1032 Words
