@@ -49,4 +49,4 @@ Today during our group meeting, we focused on splitting up the coding parts so w
 Today we met up with up with Dr. Stromberg and one of his IT technicians and came up for a solution for the database part for the application. Dr. Stromberg and his IT technicians are just going to build a simple virtual machine that is going to connect to our application where all the information is going to be stored once anyone saves a form. 
 We also talked to Dr. Brown and updated her on where we were in building application, we also talked to her about an issue with the KVDRS website that was going to be out outline in coding the application forms, however, if the website is not going to be fixed by Thursday, then we can just follow the DSI pdf version.
 
-4/1/2019
+4/1/2019:
