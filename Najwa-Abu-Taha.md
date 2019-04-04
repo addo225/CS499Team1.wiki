@@ -1,4 +1,4 @@
-GCCR COUNT TOTAL: 4300 Words
+GCCR COUNT TOTAL: 4437 Words
 * Resume:    500  Words 
 * Use Cases: 313  Words
 * Proj Plan: 1032 Words
@@ -15,7 +15,7 @@ GCCR COUNT TOTAL: 4300 Words
 * 3/3/2019:  133  Words
 * 3/25/2019: 106  Words
 * 3/26/2019: 126  Words
-* 4/1/2019:  
+* 4/1/2019:  137  Words
 
 1/24/2019:
 Today we met up with Dr. Sabrina Brown. We discussed the specifics of what she would like to expect from us at the end of the semester. We talked about the requirements that is needed for the App. We set a time to meet next week with Dr. Sabrina Brown and one of her Colleague's Arnie Stromgberg because we are going to have to talk to him about migrating the information to the uky servers. 
@@ -50,3 +50,4 @@ Today we met up with up with Dr. Stromberg and one of his IT technicians and cam
 We also talked to Dr. Brown and updated her on where we were in building application, we also talked to her about an issue with the KVDRS website that was going to be out outline in coding the application forms, however, if the website is not going to be fixed by Thursday, then we can just follow the DSI pdf version.
 
 4/1/2019:
+During Today's meeting, we talked about what is left that we need to do in order to get the app ready and running on time to show our customer, Dr. Brown on the 26th of April. We are almost done with core of the application form, we just have three more sections left to do, and then have to incorporate the save and upload button. We then all have to meet as a team to incorporate all the files together and make sure that the whole app works together. We also set up a meeting with Dr. Brown next Tuesday to show her what we have with the application so far and to see if there needs to be any changes made. I am also going to try to work on the Logo for the DSI app.
