@@ -1,4 +1,4 @@
-### GCCR Total Count: 4,037  
+### GCCR Total Count: 4,332  
 ***
 Assignment Word Counts  
 - Resume: 500  
@@ -13,7 +13,7 @@ Assignment Word Counts
 - Coding: 319  
   
 ***
-- Developer Blog Total WC: 997
+- Developer Blog Total WC: 1,292
 ***
 January 24, 2019 - Initial meeting with Dr.Sabrina Brown
 
@@ -46,7 +46,7 @@ February 4, 2019 - Team Meeting
 We began out meeting by discussing what we would like to ask Dr.Brown our next meeting. We decided that none of us understood what we needed to do to gain access to the existing website as her instructions felt incomplete. We also decided that we needed to go over the requirements of the project with her as some of the features had grown and/or changed by necessity. While talking we also stumbled upon an issue on login that would need Dr.Browns input. After our questions were settled, we started to work on the project plan assignment by dividing the section so as to have an equal amount of effort required from each of us.  
 (WC: 120)
 ***
-February 5, 2019 - meeting with Dr.Brown
+February 5, 2019 - Meeting with Dr.Brown
 
 To begin this meeting Dr.Brown showed us in more detail how to get access to the Web form. We will have to register as Fayette County coroners, as Fayette county does not currently use this system this will tell them than any of the data from Fayette county is only test data. To see much more of the Administration of the current database we would need to go to the sever's location. While this will give much more transparency on how the system works there is a risk of exposing us to sensitive data. When asked how she would like to login managed we decided that any account creation or password management is to happen on existing or future PC interface and not on the app, it will only act as a portal to the system. We then discussed the possibility of focusing on only one mobile OS as it appears that the differences between platforms is such that we would essentially need to write two apps concurrently. Dr.Brown agrees that focusing on one platform will result in a better app and will reach out to the pilot county who is providing phones their coroners to see what platform they will be using. Further confirmation of the app's requirements where held, and we decided that for permission levels we can drastically reduce the complexity by allowing coroners to manually give access to reports to others via an app interface. We decided that at the current stage, given her openness to messaging, we will change to a biweekly meeting for now and our next meeting is set for Tuesday February 19, 2019.  
 (WC: 278)
@@ -56,3 +56,33 @@ February 11, 2019 - Team Meeting
 This meeting consisted primarily on working on the project plan assignment and discussing some of the points that some of us were uncertain of. We predicted that the requirements document would soon be completed once everyone was finished polishing their section and collectively completed the planning and estimates document. Given the due date change of the assignment, we decided to do further research for the metrics document and we will collectively complete it next team meeting.  
 (WC: 82)
 ***
+February 26, 2019 - Meeting with Dr.Brown and Group Meeting  
+
+In this meeting we presented out project plan assignment to Dr.Brown to get her feedback and ensure that we are on the right track with the project. Dr.Brown was pleased with the contents of our project plan and confirmed that we are going in the right direction with the app. In this meeting we also attempted to finally get access to the KVDRS reporting system so that we could get an idea of how the online form is structured. Another thing we discussed this meeting was setting up an meeting with Arnie so that we could get the database side of things sorted out.  
+
+After our meeting with Dr.Brown, we had a team meeting and I explained how to connect our code to Github. I later created a video to help show how this was done: [Video](https://youtu.be/Sn1gc2cmkjk). After this Michael explained how he created and coded the log in page. following that we divided up the architecture assignment and planned a meeting for Sunday to finalize the assignment and create the presentation for it.  
+(WC: 184)  
+***  
+March 3, 2019 - Team Meeting  
+
+In this meeting we discussed our architecture assignment and began implementing the presentation slides and divided up who would be presenting what. We also signed up for a presentation practice at Presentation U as required by the class.  
+(WC: 44)  
+***
+March 25, 2019 - Team Meeting  
+
+In this Meeting we discussed the coding assignment and divided up the work. We also divided up the remaining coding work. Micheal took finishing the login and the landing page, Danny took the Voice to text and GPS location, and Najwa and I took the Form pages. We then discussed what we will be discussing in our meeting with Arnie tomorrow.  
+(WC: 67)  
+***
+March 26, 2019 - Meeting With Dr.Arnie Stromberg  
+
+asdf  
+(WC: )  
+***
+April 1, 2019 -  
+
+asdf  
+(WC: )
+***
+***
+Conclusion:  
+   asdf
