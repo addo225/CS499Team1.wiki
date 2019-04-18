@@ -9,7 +9,9 @@ Assignment Word Counts
     - Metrics: 62  
 - Ethics Essay: 642  
 - Architecture: 333  
+
 (Official Count 3/21 not including DevBlog: 2,721)  
+
 - Coding: 319  
   
 ***
