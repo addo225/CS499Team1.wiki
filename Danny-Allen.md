@@ -107,27 +107,57 @@ We began by discussing what we were all to have completed for this meeting. We h
 
 We constructed a list of all the major features in our application, then discussed the number of story points we wanted to put for each one. It didn’t take long as we were all in agreeance on most features. To close out the meeting, we discussed what we will all have completed for next week.
 
+Meeting Notes 5
 
+Date: February 26, 2019
+Time: 5:00pm - 6:00pm
+Location: Dr. Brown's Office
+Members: Najwa Abu-Taha, Michael Lawson, Danny Allen, Alex Dotson
+Purpose of Meeting: Discussing our finished project plan assignment with Dr. Brow.
+Notes: This week we brought along our finished project plan assignment to see what we thought and if we had to make any changes. She was thrilled with our progress and only made a few minor changes. Her requirements definitely set us on the right track and we are on schedule. We finally got signed up as county coroners so that we can access the online death scene investigation form. Her partner in Jefferson county will verify our accounts then we will have full administrative privileges. We are still working to get a meeting set up with the head of the applied statistics lab, Dr. Stromberg, who will be taking care of the database that we are using. Finally, once we finished we had a brief team meeting to discuss what we would all finish for the week. Alex was kind enough to make a youtube video demonstrating how to upload from swift to github. Then Michael was the first to start coding and he shared his login page with us and gave us a brief rundown of using the xcode IDE. The next project we have due is the architecture assignment and we split the project up four ways, I am responsible for the class diagram and Alex will be splitting the other portion of my section. Our next scheduled meeting as a team will be on Sunday to finalize and prepare our presentation so that it looks professional in class. We also scheduled our next meeting with Dr. Brown in two weeks.
 
+Date: March 3, 2019
+Time: 5:00 pm - 6:00 pm
+Location: Student Center, Lexington, KY 40503
+Members: Najwa Abu-Taha, Michael Lawson, Danny Allen, Alex Dotson
+Purpose of Meeting: Weekly team meeting to finish the architecture assignment and make sure that we are prepared for the presentation.
+Notes: Today we met at the Student Center and we all came prepared with questions regarding our portions of the architecture assignment. We have previously split it up four ways, and my part was the class diagram. I had already finished my portion so I was here to discuss and help finish unresolved parts. The class diagram had two main portions, the user class and the DSI class. The user class also used the login verification and the permissions to allow other coroners to view published cases. The DSI class was the majority of the diagram and it also uses GPS, photo, and text to speech. The DSI class itself only shows seven attributes, but each of those attributes has many more attributes. For example, the Case History attribute has over 100 more attributes in it, but the class diagram only shows case history. Finally, we talked about how we are actually going to present this assignment and we split it up the same way we did the assignment. We are required to attend PresentationU prior to giving our presentation so we scheduled that as well.
 
+Date: March 25, 2019
+Time: 5:00 pm - 6:00 pm
+Location: Student Center, Lexington, KY 40503
+Members: Najwa Abu-Taha, Michael Lawson, Danny Allen, Alex Dotson
+Purpose of Meeting: Weekly team meeting
+Notes: This week in our weekly team meeting, we are finally digging into the coding and split up some of the preliminary parts. I will be taking voice to text, Michael will be taking the landing page and login page. Finally, Alex and Najwa will begin the monstrous task of creating all the death scene investigation forms. They are estimating that there will be about fifteen views from the main storyboard. I will also be taking on GPS location when I get a chance. I have done preliminary research into this and it seems relatively straightforward. It's easy to get the GPS coordinates as x, y, and z coordinates, then I will just have to convert this to an actual address. In terms of voice to text, I will have to use the built in siri functions to convert spoken word into text to fill out the forms. We still have not met with Dr. Stromberg, and it's becoming urgent. We need them to set up the database so that we can begin on the large task of doing the back end. Fortunately, the back end should be relatively simple, it's just going to take awhile base on the size.
 
+Date: March 26, 2019
+Time: 4:00pm - 5:00pm
+Location: Multidisiciplinary Science Building
+Members: Najwa Abu-Taha, Michael Lawson, Danny Allen, Alex Dotson
+Purpose of Meeting: Meet with Dr. Stromberg
+Notes: Today, we are finally meeting with Dr. Stromberg and one of his students. Dr. Brown cannot make the meeting physically, but will call in via skype. We told them in detail about our project and how we think we should use the database. In the end, we decided that we are going to make a temporary virtual machine that will also host the server. Jonathan Milby, Dr. Stromberg's student, will be in charge of setting up the database and server and provide us with the details of how to connect with it. Dr. Brown will be responsible for setting us all up on a group email to exchange contact information in case of any problems. We then updated Dr. Brown on our progress with the app and we have been having a problem which is the KVDRS website is down and we cannot access the online form. For now, we are using the PDF we were previously given to create the app, but we would like to see the flow of the website and mimic it on our app. She tells us that she will work to resolve this problem as soon as possible.
 
+Date: April 1, 2019
+Time: Student Center, Lexington, KY 40503
+Location: 5:00 pm - 6:00 pm 
+Members: Najwa Abu-Taha, Michael Lawson, Danny Allen, Alex Dotson
+Purpose of Meeting: Weekly team meeting to get the app ready
+Notes: This week, we met and discussed everything else that we have to finish prior to our final presentation on April 26th. All the forms are almost completed, and I have begun working on the back end of the application. I have also finished the voice to text, but have put off GPS autofill as the backend has become a much more important matter. We have to all upload our individual files to Github so that we can put the final project together. We have currently scheduled another meeting with Dr. Brown on Tuesday to discuss our progress and show her our progress. Finally, I will photoshop the KVDRS logo to remove the KVDRS so we are just left with the shape of Kentucky.
 
+Date: April 18, 2019
+Time: Student Center, Lexington, KY 40503
+Location: 5:00 pm - 6:00 pm 
+Members: Danny Allen
+Notes: Tonight, I borrowed Najwa's laptop as my mac virtual machine has not been running very smoothly. I planned on completing all the back end, but only ended up completely the swift functionality. I was able to access all the variables from each of the different views and put them in a previously created struct made by Michael. I then send all of these variables into a data string which can be accessed on the server via PHP files. I then made some test files that I uploaded to the server to see if I could get the data to migrate from the swift app to the mysql database. I was successful in creating these tests, but when I tried to create the final tables, the form is far too large for mysql. I couldn't make each variable larger than 5 characters, which is too small for the requirements. Therefore, I'll have to split the database into several tables, one for each section of the death scene investigation form.
 
+Date: April 19, 2019
+Time: Student Center, Lexington, KY 40503
+Location: 5:00 pm - 6:00 pm 
+Members: Danny Allen
+Notes: I once again borrowed Najwa's laptop to finish the back end. It was a long night of debugging, but it is all finally working. Each of the sections of the application upload to their section of the database. I still need to add voice to text and may have to cut GPS autofill based on time. We are meeting all day tomorrow to finish everything on the app.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Date: April 20, 2019
+Time: Student Center, Lexington, KY 40503
+Location: 5:00 pm - 6:00 pm 
+Members: Danny Allen, Najwa Abu-Taha, Michael Lawson, Alex Dotson
+Notes: Today we finished everything in the app including the back end, save offline, and view published forms. Najwa also worked on the final presentation for Monday, and we scheduled a time to go to Presentation U on Monday morning. We are the first group to present on Monday, but it will feel good to get it out of the way. We had some problems throughout the day getting some of the errors out of was a problem, but we ended up finding then all. In terms of the presentation, I’ll be handling the architecture as I did for the last presentation, and I will also handle the live demo to show the app and that the upload to the database is sucessful. I will decrypt the data for the demo so that the audience can see that the data is actually there, but will make sure that the app encrypts everything out in the field.
