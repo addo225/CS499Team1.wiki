@@ -1,18 +1,12 @@
-GCCR Count Total: 1992
+GCCR Count Total: 5,879
 
 Resume: 500
-
 Use Cases: 313
-
-Meeting 1: 351
-
-Meeting 2: 229
-
-Meeting 3: 196
-
-Meeting 4: 242
-
-Meeting 5: 161
+Project Plan: 1155
+Ethics Essay: 606
+Architecture Assignment: 189
+Code Assignment: 319
+Developer Notebook: 2797
 
 
 Meeting Notes 1
