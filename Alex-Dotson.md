@@ -1,4 +1,4 @@
-### GCCR Total Count: 4,332  
+### GCCR Total Count: 4,638  
 ***
 Assignment Word Counts  
 - Resume: 500  
@@ -15,7 +15,7 @@ Assignment Word Counts
 - Coding: 319  
   
 ***
-- Developer Blog Total WC: 1,292
+- Developer Blog Total WC: 1,598
 ***
 January 24, 2019 - Initial meeting with Dr.Sabrina Brown
 
@@ -77,14 +77,13 @@ In this Meeting we discussed the coding assignment and divided up the work. We a
 ***
 March 26, 2019 - Meeting With Dr.Arnie Stromberg  
 
-asdf  
-(WC: )  
+In this meeting we were finally able to meet with Dr.Stromberg. Dr.Brown was unable to attend the meeting physically so she called in via Skype. While wait for Dr.Brown to call in we explained our project and how we would like to use the database with Dr.Stromberg and his colleague Jonathan Milby, who will actually be the person maintaining the database machine. Once we finished explaining our intentions with the database and it was approved, we discussed with Dr.Brown our progress. Another thing we had to discuss was that the KVDRS website was down thus preventing us from comparing our progress with the online form. Until the website is back up we will continue creating our app using the PDF form.  
+(WC: 129)  
 ***
-April 1, 2019 -  
+April 1, 2019 -  Team Meeting
 
-asdf  
-(WC: )
+In this meeting we discussed what we had remaining to do prior to our final presentation. With the KVDRS website still down we decided to just focus on matching the PDF form. We began incorporating all of our files into one project.
+(WC: 48)
 ***
-***
-Conclusion:  
-   asdf
+For the final weeks of the semester we met as a team often as needed and continued working on the app up until the final presentation and hand over the project to Dr.Brown. In our last meeting with Dr.Brown prior to the end of the semester, we had the opportunity to the person who was in charge of the Grants that Dr.Brown uses. We showed Dr.Brown and him a simulation of our app at that time and they were very pleased with how it looked. In discussing the app he had suggested an additional field in the Pills on Scene category and Dr. Brown liked the idea. As this was my category to implement, I told them that is was a simple addition and agreed to add the field.  
+(WC: 129)
