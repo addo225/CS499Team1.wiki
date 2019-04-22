@@ -2,7 +2,7 @@
 
 ***
 	
-Resume: ~405 (Not sure on this, have updated since submitting)
+Resume: 544
 
 Use Cases: 313
 	
