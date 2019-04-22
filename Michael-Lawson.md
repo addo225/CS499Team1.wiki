@@ -69,6 +69,7 @@ Developer notes WC total: 856
 04/09/2019: Sixth meeting with Dr. Brown. We met to demo the Mobile Death Scene Investigation app to our customer, Dr. Sabrina Brown. Dr. Brown seemed pleased with the progress we have made on the app so far. We also had the opportunity to meet with the man who provides the grants to Dr. Browns department, he seemed to enjoy the demo as well. (WC: 63)
 
 ***
+04/20/2019: Our meetings throughout the month have been primarily focused on completing the coding assignment write up and presentation, and trying to finish the Mobile Death Scene Investigation app. Today and tomorrow we will be meeting to push our product to completion. Alex has finished the pills on scene page, using text fields to populate a TableView embedded in the Pills_On_Scene view controller. Danny has completed the backend, allowing us to push data to the servers at UK, he is now working on allowing us to retrieve this information from the servers so that we can complete the Edit Published Forms page. Najwa has completed the Death Scene Investigation forms and has been working on putting the KVDRS logo onto the app. I have been working on creating a UIDocument subclass that uses an NSKeyedArchiver to compress the variable in the MDSIProperties struct. However, I am having issues getting the document browser view controller to work with the forms as they currently exist, and we do not have time to refactor all of the code for each form. We will likely have to find an alternative method of saving the data to device memory. (WC: 194)
 
 
 
