@@ -61,6 +61,9 @@ Developer notes WC total: 856
 04/01/2019: Seventh group meeting. We met to discuss the remaining objectives that are to be completed in order to finish the Mobile Death Scene Investigation app. The Death Scene Investigation form is almost complete, voice to text and the landing page have been implemented. We still have to find a way to save the document on the devices local storage, give the app the capacity to upload images, work on the GPS location data auto population, and Danny has to finish the backend. We have scheduled our sixth meeting with Dr. Brown for next Tuesday the ninth of April. (WC: 99)
 
 ***
+04/09/2019: Sixth meeting with Dr. Brown. We met to demo the Mobile Death Scene Investigation app to our customer, Dr. Sabrina Brown. Dr. Brown seemed pleased with the progress we have made on the app so far. We also had the opportunity to meet with the man who provides the grants to Dr. Browns department, he seemed to enjoy the demo as well. (WC: 63)
+
+***
 
 
 
