@@ -51,6 +51,12 @@ Developer notes WC total: 856
 ***
 03/25/2019: Sixth group meeting. Met to establish some organization in how we plan to tackle the coding portion of the Mobile Death Scene Investigation app. I am to work on the landing page and image upload, Danny will attempt to implement voice dictation, while Najwa and Alex create the Death Scene Investigation. We also established what kind of information we will need about the database from Dr. Stromberg, as we are to meet with him tomorrow. (WC: 76)
 
+***
+03/26/2019: Meeting with Dr. Stromberg, 5th meeting with Dr. Brown. We met with Dr. Stromberg and one of his IT technicians to discuss some details about the database. While we were previously under the impression that the database was functional and that the backend of our app had been set up by another team working out of the University, we were informed that this was, in fact, not the case. The IT technician working with Dr. Stromberg proposed setting up a simple virtual machine that will allow us to connect our app to the server, this will allow us to handle the backend of our app on the fly. Since Danny has had some experience in dealing with databases, he will be implementing the backend, we hope that this set back will not throw us off track in completing the app. Dr. Brown was able to join us via Skype, we updated her on the progress we had made and inquired about some issues we had been having with the KVDRS website. The CIRS web application has been down for the past few days, and because of this, Najwa and Alex were stalled out in completing the Death Scene Investigation forms. Dr. Brown informed us that she hopes to be able to solve these issues by Thursday, but in a worst case scenario we can use the Death Scene Investigation pdf found on the  KVDRS website itself. (WC: 237)
+
+***
+
+
 
 
 
