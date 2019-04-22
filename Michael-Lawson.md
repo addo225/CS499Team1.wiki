@@ -49,7 +49,8 @@ Developer notes WC total: 856
 03/04/2019: Practice presentation. We met to practice our in class architecture presentation at Presentation U. The practice went smoothly and we are fully prepared for the presentation. (WC: 27)
 
 ***
-03/25/2019: Sixth group meeting. Met to establish some organization in how we plan to tackle the coding portion of the Mobile Death Scene Investigation app. I am to work on the landing page and image upload, Danny will attempt to implement voice dictation, while Najwa and Alex create the Death Scene Investigation. We also established what kind of information we will need from Dr. Stromberg when we are able to set up a meeting with him. (WC: 76)
+03/25/2019: Sixth group meeting. Met to establish some organization in how we plan to tackle the coding portion of the Mobile Death Scene Investigation app. I am to work on the landing page and image upload, Danny will attempt to implement voice dictation, while Najwa and Alex create the Death Scene Investigation. We also established what kind of information we will need about the database from Dr. Stromberg, as we are to meet with him tomorrow. (WC: 76)
+
 
 
 
